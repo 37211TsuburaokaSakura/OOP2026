@@ -1,7 +1,7 @@
 using Microsoft.EntityFrameworkCore;
 using SelfOrderSystem.Data;
 using SelfOrderSystem.Services;
-using SelfOrderSystem.Hubs;
+using SelfOrderSystem.Hubs; 
 using Microsoft.AspNetCore.Authentication.Cookies;
 using Microsoft.AspNetCore.Identity;
 using SelfOrderSystem.Models;
